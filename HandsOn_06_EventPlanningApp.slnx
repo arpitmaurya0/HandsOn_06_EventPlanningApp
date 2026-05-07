@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="DataAccessLayer/DataAccessLayer.csproj" />
+  <Project Path="HandsOn_06_EventPlanningApp/HandsOn_06_EventPlanningApp.csproj" />
+</Solution>
